@@ -1,0 +1,4 @@
+# SmartTraffic - dependances Python (Fog + Cloud)
+# Installation :  pip install -r requirements.txt
+paho-mqtt>=1.6,<3     # client MQTT (le code gere les versions 1.x et 2.x)
+Flask>=2.3,<4         # tableau de bord web du Cloud

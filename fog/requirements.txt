@@ -1,0 +1,2 @@
+# SmartTraffic - Fog
+paho-mqtt>=1.6,<3

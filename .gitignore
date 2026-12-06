@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Journaux et donnees generes a l'execution
+fog_log.jsonl
+*.jsonl
+resultats/
+
+# Secrets et editeur
+.env
+.vscode/
+.idea/
